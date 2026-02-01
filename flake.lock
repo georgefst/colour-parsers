@@ -628,7 +628,8 @@
         "nixpkgs": [
           "haskell-nix",
           "nixpkgs-2511"
-        ]
+        ],
+        "test-lib": "test-lib"
       }
     },
     "stackage": {
@@ -659,6 +660,22 @@
       "original": {
         "owner": "nix-systems",
         "repo": "default",
+        "type": "github"
+      }
+    },
+    "test-lib": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1769969676,
+        "narHash": "sha256-TuycolMP/9/gj7d6Pem40GQM1PXIrVNnJ4XsmiGRJ2I=",
+        "owner": "georgefst",
+        "repo": "test-lib",
+        "rev": "616de3dbcb02a15797d019855db24e84cace5a4b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "georgefst",
+        "repo": "test-lib",
         "type": "github"
       }
     }
