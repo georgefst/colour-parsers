@@ -1,4 +1,4 @@
-module Main (main) where
+module ParseColour (main) where
 
 main :: IO ()
 main = putStrLn "Hello, Haskell!"

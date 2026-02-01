@@ -5,9 +5,10 @@ license-file: LICENSE
 author: George Thomas
 maintainer: georgefsthomas@gmail.com
 
-executable colour-parsers
-    main-is: Main.hs
-    hs-source-dirs: app
+library
+    hs-source-dirs: src
+    exposed-modules:
+        ParseColour
     default-language: GHC2024
     ghc-options:
         -Wall
