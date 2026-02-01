@@ -15,3 +15,4 @@ library
     build-depends:
         base >= 4.21,
         colour >= 2.3.6,
+        test-lib >= 0.1,
