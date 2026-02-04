@@ -5,7 +5,13 @@ license-file: LICENSE
 author: George Thomas
 maintainer: georgefsthomas@gmail.com
 
+common common
+    default-language: GHC2024
+    ghc-options:
+        -Wall
+
 library
+    import: common
     hs-source-dirs: src
     exposed-modules:
         ParseColour
@@ -15,11 +21,9 @@ library
         test-lib >= 0.1,
 
 test-suite test
+    import: common
     hs-source-dirs: test
     main-is: Test.hs
-    default-language: GHC2024
-    ghc-options:
-        -Wall
     build-depends:
         colour-parsers,
         base,
