@@ -666,11 +666,11 @@
     "test-lib": {
       "flake": false,
       "locked": {
-        "lastModified": 1769969676,
-        "narHash": "sha256-TuycolMP/9/gj7d6Pem40GQM1PXIrVNnJ4XsmiGRJ2I=",
+        "lastModified": 1770167156,
+        "narHash": "sha256-TZIOgDKdj7If8t7l1DUsKQtEa7GRgR90v12GlbHgxdY=",
         "owner": "georgefst",
         "repo": "test-lib",
-        "rev": "616de3dbcb02a15797d019855db24e84cace5a4b",
+        "rev": "992ddcd118e7510b6ed65ab5aefa97ca704e9f46",
         "type": "github"
       },
       "original": {
