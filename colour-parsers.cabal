@@ -7,6 +7,12 @@ maintainer: georgefsthomas@gmail.com
 
 common common
     default-language: GHC2024
+    default-extensions:
+        BlockArguments
+        LexicalNegation
+        NegativeLiterals
+        OverloadedStrings
+        NoMonomorphismRestriction
     ghc-options:
         -Wall
 
@@ -29,3 +35,4 @@ test-suite test
         base,
         colour,
         test-lib,
+        text,
