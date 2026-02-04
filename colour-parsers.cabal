@@ -1,4 +1,4 @@
-cabal-version: 3.0
+cabal-version: 3.8
 name: colour-parsers
 version: 0.1.0.0
 license-file: LICENSE
@@ -9,10 +9,19 @@ library
     hs-source-dirs: src
     exposed-modules:
         ParseColour
-    default-language: GHC2024
-    ghc-options:
-        -Wall
     build-depends:
         base >= 4.21,
         colour >= 2.3.6,
         test-lib >= 0.1,
+
+test-suite test
+    hs-source-dirs: test
+    main-is: Test.hs
+    default-language: GHC2024
+    ghc-options:
+        -Wall
+    build-depends:
+        colour-parsers,
+        base,
+        colour,
+        test-lib,
