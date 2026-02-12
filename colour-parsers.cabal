@@ -24,7 +24,6 @@ library
     build-depends:
         base >= 4.21,
         colour >= 2.3.6,
-        test-lib >= 0.1,
 
 test-suite test
     import: common
@@ -34,5 +33,5 @@ test-suite test
         colour-parsers,
         base,
         colour,
-        test-lib,
+        test-lib >= 0.1,
         text,
