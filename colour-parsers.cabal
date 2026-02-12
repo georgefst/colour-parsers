@@ -22,7 +22,7 @@ library
     exposed-modules:
         ParseColour
     build-depends:
-        base >= 4.21,
+        base >= 4.20,
         colour >= 2.3.6,
 
 test-suite test
